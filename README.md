@@ -13,6 +13,7 @@
 <a href="#quick-start"><img src="https://img.shields.io/badge/Claude-plugin-D97757?logo=anthropic&logoColor=white" alt="Claude plugin"></a>
 <a href="docs/install.md"><img src="https://img.shields.io/badge/MCP-connector-F05AB8" alt="MCP connector"></a>
 <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-5AC8FA" alt="Pull requests welcome"></a>
+<a href="https://glama.ai/mcp/servers/Phygital-Brain/phygital-brain"><img src="https://glama.ai/mcp/servers/Phygital-Brain/phygital-brain/badges/score.svg" alt="Phygital-Brain/phygital-brain MCP server"></a>
 </p>
 <p align="center">
 <a href="docs/other-agents.md"><img src="https://img.shields.io/badge/agents-Claude%20%C2%B7%20Codex%20%C2%B7%20Hermes%20%C2%B7%20OpenClaw-0B0D12?labelColor=F05AB8" alt="Agents: Claude, Codex, Hermes Agent, OpenClaw and others"></a>
