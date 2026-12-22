@@ -7,7 +7,7 @@ Notes for AI agents (Claude Code, Codex, Hermes Agent, OpenClaw, Cursor and othe
 
 ## What this is
 
-Phygital Brain is an OS (operating system) for notes: a folder of Markdown notes in a cloud drive that works as the person's knowledge base and as the agent's operating system. It's two skills that any agent working in a folder can follow, packaged as a Claude plugin. There is no program: everything is instructions, templates and four HTML forms. Licence Apache-2.0. The name and logo are not covered (see [TRADEMARKS.md](TRADEMARKS.md)).
+Phygital Brain is an OS (operating system) for notes: a folder of Markdown notes in a cloud drive that works as the person's knowledge base and as the agent's operating system. It's three skills that any agent working in a folder can follow, packaged as a Claude plugin. There is no program: everything is instructions, templates and four HTML forms. Licence Apache-2.0. The name and logo are not covered (see [TRADEMARKS.md](TRADEMARKS.md)).
 
 ## Layout
 
@@ -26,10 +26,9 @@ skills/add-language/SKILL.md      makes a full set in a new language, or switche
 skills/brain-setup/i18n/{code}/   built language sets (don't edit: run scripts/i18n.py build)
 languages/                        en.json source strings, {code}.json and {code}/ translations, TRANSLATING.md
 scripts/i18n.py                   extract, build and check translations
-docs/                             for people: getting started, use cases, FAQ, glossary, add more skills, importing, connect your apps, teams, limits, example brain, phone, how it works, other agents, fast search with Phygital Engram
+docs/                             for people: getting started, use cases, FAQ, glossary, add more skills, importing, connect your apps, limits, example brain, phone, how it works, other agents, fast search with Phygital Engram
 docs/folders/                     one page per brain folder, and the main rules in plain words
 docs/images/                      the README picture and the logo
-languages/                        how other languages work
 scripts/check.py                  the checks (no installs needed)
 scripts/build_mcpb.py             builds dist/phygital-brain.mcpb, the Claude desktop extension, for the release
 mcp/server.mjs                    the connector: an MCP server with no dependencies that serves skills/
